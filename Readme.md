@@ -61,3 +61,7 @@ Her bölüm kendi içerisinde organize edilerek git üzerinde farklı branch kul
 Bir branch yapısından bir diğerine geçmek üzere aşağıdaki komut setini kullanabilirsiniz.
 
 > git checkout <branch_adi>
+
+## Lisans
+
+[MIT](LICENSE) © 2026 Yusuf İslam Aras
